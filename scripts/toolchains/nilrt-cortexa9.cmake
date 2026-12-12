@@ -9,7 +9,7 @@ if(NOT _NILRT_CORTEX_A9_TOOLCHAIN)
     set(CMAKE_CROSSCOMPILING ON)
 
     # Compile tools location
-    set(OE_COMPILE_TOOLS_DIR "/usr/local/oecore-x86_64/")
+    set(OE_COMPILE_TOOLS_DIR "/usr/local/oecore-arm32")
 
     # Sysroot configuration
     set(SDKTARGETSYSROOT "${OE_COMPILE_TOOLS_DIR}/sysroots/cortexa9-vfpv3-nilrt-linux-gnueabi")
@@ -23,7 +23,8 @@ if(NOT _NILRT_CORTEX_A9_TOOLCHAIN)
 
     set(CMAKE_C_COMPILER "${TOOLCHAIN_BIN_DIR}/${CROSS_COMPILE_PREFIX}gcc")
     set(CMAKE_CXX_COMPILER "${TOOLCHAIN_BIN_DIR}/${CROSS_COMPILE_PREFIX}g++")
-    # Don't define an ASM compiler so we use gcc instead
+    # Don't specify the ASM compiler as it won't know what to do with the --SYSROOTS arg
+    # and CMAKE will use the C_COMPILER
     # set(CMAKE_ASM_COMPILER "${TOOLCHAIN_BIN_DIR}/${CROSS_COMPILE_PREFIX}as")
 
     # Binutils
@@ -35,8 +36,8 @@ if(NOT _NILRT_CORTEX_A9_TOOLCHAIN)
     set(CMAKE_OBJDUMP "${TOOLCHAIN_BIN_DIR}/${CROSS_COMPILE_PREFIX}objdump" CACHE FILEPATH "Objdump")
 
     # Compiler and Linker Flags
-    set(CMAKE_C_FLAGS_INIT "-march=armv7-a -mfpu=vfpv3  -mfloat-abi=softfp -mcpu=cortex-a9 -O3 -fPIC")
-    set(CMAKE_CXX_FLAGS_INIT "-march=armv7-a -mfpu=vfpv3  -mfloat-abi=softfp -mcpu=cortex-a9 -O3 -fPIC")
+    set(CMAKE_C_FLAGS_INIT "-mfpu=vfpv3  -mfloat-abi=softfp -mcpu=cortex-a9 -O3 -fPIC")
+    set(CMAKE_CXX_FLAGS_INIT "-mfpu=vfpv3  -mfloat-abi=softfp -mcpu=cortex-a9 -O3 -fPIC")
 
     set(CMAKE_MODULE_LINKER_FLAGS_INIT "-Wl,-O1")
     set(CMAKE_SHARED_LINKER_FLAGS_INIT "-Wl,-O1")
