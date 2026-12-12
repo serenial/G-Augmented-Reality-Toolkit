@@ -6,10 +6,13 @@
 #include "g_ar_toolkit/lv_interop/lv_error.hpp"
 #include "g_ar_toolkit/lv_interop/lv_str.hpp"
 #include "g_ar_toolkit/lv_interop/lv_image.hpp"
+#include "g_ar_toolkit/lv_interop/lv_enums.hpp"
 #include "g_ar_toolkit_export.h"
 
 using namespace g_ar_toolkit;
 using namespace lv_interop;
+
+using LV_ImWriteFlagHandle_t = LV_1DArrayHandle_t<LV_EnumImWriteFlags_t::LV_ImWriteKeyValue_t>;
 
 extern "C"
 {
@@ -17,7 +20,9 @@ extern "C"
         LV_ErrorClusterPtr_t error_cluster_ptr,
         LV_StringHandle_t path_string_handle,
         LV_EDVRReferencePtr_t src_edvr_ref_ptr,
-        LV_BooleanPtr_t save_alpha_ptr)
+        LV_BooleanPtr_t save_alpha_ptr,
+        LV_ImWriteFlagHandle_t flags_handle
+    )
     {
         try
         {
@@ -28,7 +33,7 @@ extern "C"
             if (src.is_bgra() && *save_alpha_ptr || src.is_greyscale())
             {
                 // colour and write ARGB or greyscale
-                success = cv::imwrite(path_string_handle, src);
+                success = cv::imwrite(path_string_handle, src, LV_EnumImWriteFlags_t::pairs_as_vector(flags_handle));
             }
             else
             {
@@ -36,7 +41,7 @@ extern "C"
                 cv::Mat bgr(src.size(), CV_8UC3);
                 cv::cvtColor(src, bgr, cv::COLOR_BGRA2BGR);
 
-                success = cv::imwrite(path_string_handle, bgr);
+                success = cv::imwrite(path_string_handle, bgr, LV_EnumImWriteFlags_t::pairs_as_vector(flags_handle));
             }
 
             if (!success)
@@ -57,6 +62,7 @@ extern "C"
         LV_StringHandle_t extension_handle,
         LV_EDVRReferencePtr_t src_edvr_ref_ptr,
         LV_BooleanPtr_t write_alpha_ptr,
+        LV_ImWriteFlagHandle_t flags_handle,
         LV_StringHandle_t buffer_handle
     )
     {
@@ -71,7 +77,7 @@ extern "C"
             if (src.is_bgra() && *write_alpha_ptr || src.is_greyscale())
             {
                 // colour and write ARGB or greyscale
-                success = cv::imencode(extension_handle, src, buffer);
+                success = cv::imencode(extension_handle, src, buffer, LV_EnumImWriteFlags_t::pairs_as_vector(flags_handle));
             }
             else
             {
@@ -79,7 +85,7 @@ extern "C"
                 cv::Mat bgr(src.size(), CV_8UC3);
                 cv::cvtColor(src, bgr, cv::COLOR_BGRA2BGR);
 
-                success = cv::imencode(extension_handle, bgr, buffer);
+                success = cv::imencode(extension_handle, bgr, buffer, LV_EnumImWriteFlags_t::pairs_as_vector(flags_handle));
             }
 
             if (!success)

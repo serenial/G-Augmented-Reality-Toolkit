@@ -310,6 +310,8 @@
 			<Item Name="Greyscale Image.ctl" Type="VI" URL="../Greyscale Image.ctl"/>
 			<Item Name="Image Draw Offset.ctl" Type="VI" URL="../Image Draw Offset.ctl"/>
 			<Item Name="Image Read Size.ctl" Type="VI" URL="../Image Read Size.ctl"/>
+			<Item Name="Image Write Flag-Value Pair.ctl" Type="VI" URL="../Image Write Flag-Value Pair.ctl"/>
+			<Item Name="Image Write Flags.ctl" Type="VI" URL="../Image Write Flags.ctl"/>
 			<Item Name="In-Range Image Colour Range.ctl" Type="VI" URL="../In-Range Image Colour Range.ctl"/>
 			<Item Name="In-Range Image Grey Range.ctl" Type="VI" URL="../In-Range Image Grey Range.ctl"/>
 			<Item Name="Interpolation Mode.ctl" Type="VI" URL="../Interpolation Mode.ctl"/>

@@ -1,7 +1,10 @@
 #pragma once
 
+#include <vector>
+
 #include <opencv2/core/base.hpp>
 #include <opencv2/imgproc.hpp>
+#include <opencv2/imgcodecs.hpp>
 
 #include "./lv_array_1d.hpp"
 
@@ -55,6 +58,18 @@ namespace g_ar_toolkit
                 // ...
                 return (m_value *2) + 3;
             }
+            private:
+            uint8_t m_value;
+        };
+
+        class LV_EnumImWriteFlags_t{
+            public:
+            operator cv::ImwriteFlags() const;
+            struct LV_ImWriteKeyValue_t{
+                uint8_t m_key;
+                int32_t m_value;
+            };
+            static std::vector<int> pairs_as_vector(LV_1DArrayHandle_t<LV_ImWriteKeyValue_t> handle);
             private:
             uint8_t m_value;
         };
