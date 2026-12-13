@@ -40,5 +40,11 @@
       "name": "tinyobjloader",
       "platform": "!arm32"
     }
+  ],
+  "overrides": [
+    {
+      "name": "nu-book-zxing-cpp",
+      "version": "2.3.0"
+    }
   ]
 }
