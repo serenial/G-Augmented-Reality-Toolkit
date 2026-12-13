@@ -40,7 +40,6 @@ if(NOT _OE_ARM3V7_A_TOOLCHAIN)
     set(CMAKE_OBJDUMP "${TOOLCHAIN_EXECUTABLE_PREFIX}objdump" CACHE FILEPATH "Objdump")
 
     # Compiler and Linker Flags
-    set(CMAKE_CXX_STANDARD 17)
     set(CMAKE_C_FLAGS_INIT "-march=armv7-a -mfpu=vfp -mfloat-abi=softfp -O3 -fPIC")
     set(CMAKE_CXX_FLAGS_INIT "-march=armv7-a -mfpu=vfp -mfloat-abi=softfp -O3 -fPIC")
 
