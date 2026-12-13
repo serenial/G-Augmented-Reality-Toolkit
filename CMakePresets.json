@@ -11,7 +11,7 @@
             "hidden": true,
             "generator": "Ninja",
             "cacheVariables": {
-                "CMAKE_CXX_STANDARD": "20",
+                "CMAKE_CXX_STANDARD": "17",
                 "CMAKE_C_STANDARD": "17",
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/vcpkg/scripts/buildsystems/vcpkg.cmake",
                 "CMAKE_BUILD_TYPE": "Debug",
@@ -78,7 +78,6 @@
             "inherits": "linux-x64-release",
             "binaryDir": "${sourceDir}/build/oe-armv7a",
             "cacheVariables": {
-                "CMAKE_CXX_STANDARD": "17",
                 "CMAKE_BUILD_TYPE": "Release",
                 "VCPKG_TARGET_TRIPLET": "armv7a-oe-linux-ci",
                 "VCPKG_CHAINLOAD_TOOLCHAIN_FILE": "${sourceDir}/scripts/toolchains/oe-armv7a.cmake",
@@ -92,7 +91,6 @@
             "inherits": "linux-x64-release",
             "binaryDir": "${sourceDir}/build/nilrt-cortexa9",
             "cacheVariables": {
-                "CMAKE_CXX_STANDARD": "17",
                 "CMAKE_BUILD_TYPE": "Release",
                 "VCPKG_TARGET_TRIPLET": "cortexa9-nilrt-linux-ci",
                 "VCPKG_CHAINLOAD_TOOLCHAIN_FILE": "${sourceDir}/scripts/toolchains/nilrt-cortexa9.cmake",
