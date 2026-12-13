@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-01-26 14:39:25" Modified_Date="2026-09-20 17:53:44" Creator="john" Comments="" ID="b49469cc37428464a951e62ebb206a59">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-01-26 14:39:25" Modified_Date="2026-12-13 10:01:50" Creator="john" Comments="" ID="9d05ccff702e5d5d69855b57df689465">
   <Library_General_Settings>
     <Package_File_Name>serenial_io_g_augmented_reality_toolkit</Package_File_Name>
-    <Library_Version>1.9.0.5</Library_Version>
+    <Library_Version>1.10.0.2</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>build\source-distribution</Library_Source_Folder>
     <Library_Output_Folder>build</Library_Output_Folder>
@@ -19,7 +19,7 @@
   </Library_General_Settings>
   <Advanced_Settings>
     <Package_Dependencies>
-      <Additional_External_Dependencies>serenial_io_g_augmented_reality_toolkit_shared_binaries =1.9.0.5</Additional_External_Dependencies>
+      <Additional_External_Dependencies>serenial_io_g_augmented_reality_toolkit_shared_binaries =1.10.0.3</Additional_External_Dependencies>
     </Package_Dependencies>
     <Custom_Action_VIs>
       <Pre-Build_VI/>
@@ -52,8 +52,8 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
       <Copyright>Copyright (c) 2025, serenial and contributors</Copyright>
       <Packager>Serenial</Packager>
       <URL>https://gitlab.com/serenial/g-augmented-reality-toolkit/</URL>
-      <Release_Notes>* Add Encode Image to File Buffer
-* Fixed Install on Linux</Release_Notes>
+      <Release_Notes>* Fixed Encode Image to File Buffer
+* Added Image File Write Option</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -371,7 +371,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.examples\Browse OPKG Packages.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>F4C102707D221F8542D01433513CBB01</GUID>
+      <GUID>0C5C53D9850F8A16050FA1BED05F18D7</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -658,7 +658,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\Encode Image to File Buffer</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>D22DEF2E1E2147A195DA974E877FEB8C</GUID>
+      <GUID>04F60912111BF0687507B185957B2E8D</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -735,7 +735,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.image\Get Mapped Memory Access Information.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>AD351851A589775FA7E1B740E221F1AC</GUID>
+      <GUID>D37741AA139EA77EBDF2BEBEC6D7D230</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -1246,7 +1246,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.image\CLAHE</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>0057B3E4E3AD418C545239AC4A691F94</GUID>
+      <GUID>8F71A58971BC4AFF269D29B30F48067A</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -1491,7 +1491,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.capture\Stream\Stop.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>875ACA18D6DF00742D31DC3E8C4D8791</GUID>
+      <GUID>E195E1D66DCCE4F727ECBA874D3F1A16</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -1638,7 +1638,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\DNN Detection Model</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>60111A57001F0AFBC6E31E956148FA8D</GUID>
+      <GUID>226D733094D1010B5B50734858A6BAD4</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -1743,7 +1743,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\Apriltag Detector\Get Time Profiler Data.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>F5157B22ECA3ECE176A4DA8F1EC9F789</GUID>
+      <GUID>833B81AC4BB7CDA8E0624C8D0021E96C</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -1890,7 +1890,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\Barcode Detector\Detect Barcodes.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>29594672031B9E439BFBC65DE673D4DF</GUID>
+      <GUID>17AD7A2D43AFAD5CA452386314D9BBE6</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -1967,7 +1967,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.shape\Contour Convex Hull.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>B18B6CF012C661CAD9FEC72F29023678</GUID>
+      <GUID>A870A2D8F9698B8DFF39BC76D1A3B916</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -2380,7 +2380,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.ar\Quaternion Average.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>E254E13168BB26C86F74396E5BF3CAE6</GUID>
+      <GUID>27A1AC68CE5254BD43D1EEB559EB9929</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -2457,7 +2457,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.ar\Estimate Affine.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>95A0F4BD3D99470C466C9CD8A51735B6</GUID>
+      <GUID>8A0A351BC31D982C5215F7EAB02A5CC1</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -2772,7 +2772,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.examples\Verify Shared Binary Versions.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>271F90FA294D64EECF5D3A44FD1CF4B8</GUID>
+      <GUID>4AB04195DB01D827943E0271F6D0CC02</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -2835,7 +2835,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\QR Code Encoder</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>3B729895EA8194217C350C1D226E0493</GUID>
+      <GUID>B498084565DD87E2CD7DB4635C795189</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>12</Parent_Palette_Index>
@@ -2982,7 +2982,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\QR Code Detector\Detect and Decode Multiple.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>CF4CE6AE32E0C0DA6A91533BFDFD47E9</GUID>
+      <GUID>82EF24D993F78A32B366AEE4FAD17EA5</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>12</Parent_Palette_Index>
@@ -3073,7 +3073,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\WeChat QR Code Detector\Set Scaling Factor.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>FBED2983E87696EFD62FB077676818CF</GUID>
+      <GUID>8BDDA40466A95372C46FD22BDA46220B</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>12</Parent_Palette_Index>
@@ -3136,7 +3136,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\QR Code Encoder\Encode.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>D0162F96412478CBE7C031FA41B291A3</GUID>
+      <GUID>A1E5932DE6AABD672D75F10A5DEC7B5E</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -3199,7 +3199,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path/>
         <VI_Title/>
       </Items_Data>
-      <GUID>C769E13DF90CCB759C4502B7979A313C</GUID>
+      <GUID>D0569B8A3FF3C7A4404587005E9201FB</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -3262,7 +3262,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\Text Recognizer</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>192D975E8B3798AD1C2BE8AD6DAC9384</GUID>
+      <GUID>93A63472A92A2E2DB03A8816C5374E1B</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>17</Parent_Palette_Index>
@@ -3325,7 +3325,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\Text Detector\Detect Text.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>9F3717F248804B16E55453DAE338D01F</GUID>
+      <GUID>BE8E981B1CC51F9E5B2BBA60B6C64AFD</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>17</Parent_Palette_Index>
@@ -3388,7 +3388,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\Text Recognizer\Recognize Text.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>86015D3F342EBC46A437C551EF24137D</GUID>
+      <GUID>3C14384F4BB7D3F1B51F4E7CF65F67A2</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>17</Parent_Palette_Index>
@@ -3451,7 +3451,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\Text Tesseract\Run.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>97C651186A26DF04476EA9A5D83166FB</GUID>
+      <GUID>CD71F3795BC3C566D6EEA5D834025637</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>9</Parent_Palette_Index>
@@ -3528,7 +3528,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.ar\Image Distorter\Destroy.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>6F5A7A9165547B97B603C585177A16E9</GUID>
+      <GUID>FD860A91463226E5286EF14E929D1B7A</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>9</Parent_Palette_Index>
@@ -3633,7 +3633,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.ar\Image Undistorter\Destroy.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>545AE842E7D77CDE2ADCC4A528A561F6</GUID>
+      <GUID>471B52E30E0FF13033BE5DE92E1C4C2E</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -3696,7 +3696,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.video_io\Writer (ARGB)</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>D1049016C7FAA246D7F6E6CAA84F3D5E</GUID>
+      <GUID>6A4A6461E642BC58A78316F9C2921B00</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>23</Parent_Palette_Index>
@@ -3801,7 +3801,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.video_io\Reader\Read Frame.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>043DFD202476792918FAA55BA43C8139</GUID>
+      <GUID>7976053EFE3AC31C2DBDAA34A74ABA59</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>23</Parent_Palette_Index>
@@ -3864,7 +3864,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.video_io\Writer (ARGB)\Write Frame.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>AFC47D83FE31A2B2768D06F188CFCB74</GUID>
+      <GUID>07BB9DA00FC87AB2EB809BB67DC3F919</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>23</Parent_Palette_Index>
@@ -3927,7 +3927,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.video_io\Writer (Greyscale)\Write Frame.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>6D6919A71563721BE1B0A4D7BFEB4848</GUID>
+      <GUID>A30B4243B9938A41D608BFC42F26903B</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>3</Parent_Palette_Index>
@@ -3990,7 +3990,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.image\CLAHE\Destroy.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>C33DABA140F8362AC8391E80487E92BE</GUID>
+      <GUID>3C83413151E1CDF98E60B558C8B7F98C</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -4053,7 +4053,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.feature_detection\DNN Detection Model\Detect.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>430281BAE2D0354D3A395A6219FE53AB</GUID>
+      <GUID>675DF25424DEEDCF23F3E49BFDAF0F48</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -4130,7 +4130,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.image\Image to File-Buffer Encoder\Destroy.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>BFBD8D4144647A185C0D5BFD29EF907A</GUID>
+      <GUID>A89CCE69B64F6252C7086ECAD5407774</GUID>
     </Functions_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>-1</Parent_Palette_Index>
@@ -4193,7 +4193,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.ar</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>8EE70D2919B560D47EE0B6A820EFDF92</GUID>
+      <GUID>296EA656449248062E592D561FBEF684</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -4340,7 +4340,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.common\Window Size (Integer).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>2718AFA9A8FED9DB4621308D148BB560</GUID>
+      <GUID>D0888820D166F92B2C36FED78A05B9EC</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -4655,7 +4655,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.image\Poly Lines Shape Draw Mode.ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>A290316B75E4F83083CA5E6FA2D89312</GUID>
+      <GUID>7BF2F02D46CAD9814F8E929EBD32B1E5</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -4816,7 +4816,7 @@ This toolkit supports Windows and Linux Desktop, NI-Linux-RT (x64) targets. The 
         <Path>build\source-distribution\g_ar_toolkit.ar\tvec.ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>74BC1D8C8C136118B8E56FB21D3A0429</GUID>
+      <GUID>074D6F2FD466CA5445135BA30429245A</GUID>
     </Controls_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>

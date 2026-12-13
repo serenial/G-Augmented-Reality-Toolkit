@@ -36,7 +36,7 @@ namespace
             if (src.channels() == 4 && write_alpha || src.channels() == 1)
             {
                 // colour and write ARGB or greyscale
-                success = cv::imencode(ext, src, buffer);
+                success = cv::imencode(ext, src, buffer, flags);
             }
             else
             {
@@ -46,7 +46,7 @@ namespace
                 }
                 cv::cvtColor(src, bgr, cv::COLOR_BGRA2BGR);
 
-                success = cv::imencode(ext, bgr, buffer);
+                success = cv::imencode(ext, bgr, buffer, flags);
             }
 
             if (success)
