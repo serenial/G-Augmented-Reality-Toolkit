@@ -18,6 +18,8 @@ namespace g_ar_toolkit
             scoped_file_descriptor(scoped_file_descriptor &&);
             scoped_file_descriptor(const std::string&, int flags);
             ~scoped_file_descriptor();
+            scoped_file_descriptor(const scoped_file_descriptor&) = delete;
+            scoped_file_descriptor& operator=(const scoped_file_descriptor&) = delete;
             operator int() const;
 
         private:
@@ -32,6 +34,8 @@ namespace g_ar_toolkit
             scoped_mmap_buffer(scoped_mmap_buffer &&);
             scoped_mmap_buffer(size_t, int, int, int, off_t);
             ~scoped_mmap_buffer();
+            scoped_mmap_buffer(const scoped_mmap_buffer&) = delete;
+            scoped_mmap_buffer& operator=(const scoped_mmap_buffer&) = delete;
             operator void *() const;
             operator uint8_t *() const;
             uint8_t *get();

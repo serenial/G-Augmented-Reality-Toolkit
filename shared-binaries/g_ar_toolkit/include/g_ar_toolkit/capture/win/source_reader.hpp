@@ -164,6 +164,9 @@ namespace g_ar_toolkit
                 }
             }
 
+            SourceReader(const SourceReader&) = delete;
+            SourceReader& operator=(const SourceReader&) = delete;
+
         private:
             // make constructor/destructor private to force usage through create and Release
             ~SourceReader();

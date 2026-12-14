@@ -18,6 +18,9 @@ namespace g_ar_toolkit
             decoder_mjpeg() = delete;
             decoder_mjpeg(int width, int height);
             ~decoder_mjpeg();
+            decoder_mjpeg(const decoder_mjpeg&) = delete;
+            decoder_mjpeg& operator=(const decoder_mjpeg&) = delete;
+            
 
         private:
             tjhandle m_decompressor;

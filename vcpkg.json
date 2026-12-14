@@ -2,7 +2,13 @@
   "dependencies": [
     "apriltag",
     "eigen3",
-    "libjpeg-turbo",
+    {
+      "name": "libjpeg-turbo",
+      "features": [
+        "turbojpeg"
+      ],
+      "platform": "linux"
+    },
     {
       "name": "opencv4",
       "default-features": false,

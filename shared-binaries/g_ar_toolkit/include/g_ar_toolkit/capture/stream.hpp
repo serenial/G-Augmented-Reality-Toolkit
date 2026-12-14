@@ -67,6 +67,8 @@ namespace g_ar_toolkit
 
             Stream(const std::string& device_id, stream_type_t stream_type);
             ~Stream();
+            Stream(const Stream&) = delete;
+            Stream& operator=(const Stream&) = delete;
             void start_stream();
             void stop_stream();
             bool capture_frame(cv::Mat &, std::chrono::milliseconds);

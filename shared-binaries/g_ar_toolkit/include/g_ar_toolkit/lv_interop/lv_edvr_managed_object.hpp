@@ -39,21 +39,23 @@ namespace g_ar_toolkit
                 CPP
             };
 
-            struct persistant_data
+            struct persistent_data
             {
                 T* object;
                 lock_states locked;
                 std::mutex m;
                 std::condition_variable cv;
                 const std::function<LV_MgErr_t(T*,LV_EDVRDataPtr_t)> on_lock, on_unlock;
-                persistant_data(std::function<LV_MgErr_t(T*, LV_EDVRDataPtr_t)> on_lock, std::function<LV_MgErr_t(T*, LV_EDVRDataPtr_t ptr)> on_unlock): on_lock(on_lock), on_unlock(on_unlock){}
-                ~persistant_data(){
+                persistent_data(std::function<LV_MgErr_t(T*, LV_EDVRDataPtr_t)> on_lock, std::function<LV_MgErr_t(T*, LV_EDVRDataPtr_t ptr)> on_unlock): on_lock(on_lock), on_unlock(on_unlock){}
+                ~persistent_data(){
                     delete object;
                 }
+                persistent_data(const persistent_data&) = delete;
+                persistent_data& operator=(const persistent_data&) = delete;
             };
 
             // locking and unlocking utility functions
-            static inline void lock(EDVRManagedObject::persistant_data *d, lock_states transition_to)
+            static inline void lock(EDVRManagedObject::persistent_data *d, lock_states transition_to)
             {
                 // obtain the mutex
                 std::unique_lock<std::mutex> lk(d->m);
@@ -66,7 +68,7 @@ namespace g_ar_toolkit
                 lk.unlock();
                 d->cv.notify_one();
             }
-            static inline void unlock(EDVRManagedObject::persistant_data *d, lock_states transition_from)
+            static inline void unlock(EDVRManagedObject::persistent_data *d, lock_states transition_from)
             {
                 {
                     // obtain the mutex
@@ -85,7 +87,7 @@ namespace g_ar_toolkit
                 // LabVIEW is trying to obtain the data referenced by the EDVR
                 try
                 {
-                    persistant_data *pdp = reinterpret_cast<persistant_data *>(ptr->metadata_ptr);
+                    persistent_data *pdp = reinterpret_cast<persistent_data *>(ptr->metadata_ptr);
                     EDVRManagedObject::lock(pdp, lock_states::LABVIEW);
                     return pdp->on_lock(pdp->object, ptr);
                 }
@@ -100,7 +102,7 @@ namespace g_ar_toolkit
             static LV_MgErr_t on_labview_unlock(LV_EDVRDataPtr_t ptr)
             {
                 LV_MgErr_t result = LV_ERR_noError;
-                persistant_data *pdp = reinterpret_cast<persistant_data *>(ptr->metadata_ptr);
+                persistent_data *pdp = reinterpret_cast<persistent_data *>(ptr->metadata_ptr);
                 try
                 {
                       result = pdp->on_unlock(pdp->object, ptr);
@@ -116,7 +118,7 @@ namespace g_ar_toolkit
             
             static void on_labview_delete(LV_EDVRDataPtr_t ptr)
             {
-                persistant_data *pdp = reinterpret_cast<persistant_data *>(ptr->metadata_ptr);
+                persistent_data *pdp = reinterpret_cast<persistent_data *>(ptr->metadata_ptr);
                 // obtain the mutex
                 std::unique_lock<std::mutex> lk(pdp->m);
                 // wait for the locked flag to be cleared
@@ -153,8 +155,8 @@ namespace g_ar_toolkit
                     throw std::runtime_error("Unable to create a data-reference to associate with the supplied EDVR Refnum.");
                 }
 
-                // initialize persistant_data object
-                persistant_data *persistant_data_ptr = new persistant_data(on_lock, on_unlock);
+                // initialize persistent_data object
+                persistent_data *persistant_data_ptr = new persistent_data(on_lock, on_unlock);
 
                 // set the metadata_ptr of the new edvr data pointer
                 data_ptr->metadata_ptr = reinterpret_cast<uintptr_t>(persistant_data_ptr);
@@ -180,16 +182,16 @@ namespace g_ar_toolkit
                 return data_ptr;
             }
 
-            persistant_data *get_data()
+            persistent_data *get_data()
             {
-                return reinterpret_cast<persistant_data *>(edvr_data_ptr->metadata_ptr);
+                return reinterpret_cast<persistent_data *>(edvr_data_ptr->metadata_ptr);
             }
 
             // private properties - the order here is important for the initialization step
             const LV_EDVRReferencePtr_t edvr_ref_ptr;
             const LV_EDVRContext_t ctx;
             const LV_EDVRDataPtr_t edvr_data_ptr;
-            persistant_data *const data;
+            persistent_data *const data;
 
         public:
             // create from exisiting object

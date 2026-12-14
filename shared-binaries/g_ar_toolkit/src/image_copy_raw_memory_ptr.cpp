@@ -36,6 +36,8 @@ namespace
     public:
         Locked_Image_t(LV_EDVRReferencePtr_t);
         ~Locked_Image_t();
+        Locked_Image_t(const Locked_Image_t&) = delete;
+        Locked_Image_t& operator=(const Locked_Image_t&) = delete;
         void copy_memory_info(LV_RawMemoryPtrInfoPtr_t) const;
 
     private:
