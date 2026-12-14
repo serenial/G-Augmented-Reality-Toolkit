@@ -228,6 +228,11 @@ namespace g_ar_toolkit
                 }
             }
 
+            // make the class non-copyable
+            // TODO - consider adding a move operator
+            EDVRManagedObject(const EDVRManagedObject&) = delete;
+            EDVRManagedObject& operator=(const EDVRManagedObject&) = delete;
+
             T* operator->()
             {
                 return data->object;

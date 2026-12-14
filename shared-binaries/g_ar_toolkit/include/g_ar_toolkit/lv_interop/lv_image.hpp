@@ -20,6 +20,10 @@ namespace g_ar_toolkit
         lv_image(LV_EDVRReferencePtr_t, bool parallel_read = false);
         // destructor
         ~lv_image();
+        // make class non-copyable (as per rule of 3 where we have custom destructor)
+        // TODO - consider adding a move constructor
+        lv_image(const lv_image&) = delete;
+        lv_image& operator=(const lv_image&) = delete;
         bool is_bgra() const;
         bool is_greyscale() const;
         bool is_empty() const;
